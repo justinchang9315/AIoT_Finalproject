@@ -8,11 +8,12 @@
 接著使用pip install --upgrade pip指令將pip更新到最新版本
 接著按照順序安裝幾個必要套件
 1. pip install Flask adafruit-circuitpython-dht line-bot-sdk python-dotenv
-2. pip list檢查是否有安裝完成
-3. sudo apt update
-4. sudo apt install snapd
-5. sudo reboot完後系統會自動斷線為正常情況需要重新連線後不需重複上述步驟直接往步驟6
-6. sudo snap install core
+2. pip install -r requirements.txt
+3. pip list檢查是否有安裝完成
+4. sudo apt update
+5. sudo apt install snapd
+6. sudo reboot完後系統會自動斷線為正常情況需要重新連線後不需重複上述步驟直接往步驟6
+7. sudo snap install core
 
 接著再workspace底下創建一個.env資料夾
 #你的Gemnini API Key
@@ -24,10 +25,9 @@ LINE_CHANNEL_SECRET=你的LINE秘密金鑰
 
 註冊https://ngrok.com/
 接著繼續按照順序在終端機底下以下指令
-1.sudo snap install ngrok
-2.ngrok config add-authtoken XXXXXX <-- 須改為自己LINE的authtoken 
-3.ngrok http 5000
-4.執行python final.py
-5.在LINE Developers Console中開啟Verify並把 Enable 改成"Use webhook".
-
+1. sudo snap install ngrok
+2. ngrok config add-authtoken XXXXXX <-- 須改為自己LINE的authtoken 
+3. ngrok http 5000
+4. 執行python final.py
+5. 在LINE Developers Console中開啟Verify並把 Enable 改成"Use webhook"
 這樣就可以透過LINE對話框控制系統
