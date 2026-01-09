@@ -1,4 +1,4 @@
-# AIoT_Finalproject
+# AIoT_FinalProject
 
 #硬體需求:Raspberry Pi 5、DHT22、LED 燈 x 3、麵包板、電阻、杜邦線
 
